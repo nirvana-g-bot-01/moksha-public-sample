@@ -1,0 +1,37 @@
+{
+  "releaseFormat": 1,
+  "appletId": "gbot-public-notes",
+  "name": "Public notes sample",
+  "version": "0.1.0",
+  "bundle": {
+    "file": "applet-gbot-public-notes.bundle.json",
+    "sha256": "332848f1b0cf4ab400730aec6032cda5cf15062f6e3b0b594ab275233f5245b5",
+    "size": 414901
+  },
+  "compat": {
+    "manifestSchema": 6,
+    "bundleFormat": 3,
+    "protocol": 3,
+    "adapterApi": 1,
+    "sdk": "0.0.3",
+    "tools": "0.0.3",
+    "builtAt": "2026-12-15T06:36:43Z"
+  },
+  "origins": [
+    "https://example.com"
+  ],
+  "capabilities": {
+    "storage": false,
+    "services": []
+  },
+  "toolchain": {
+    "node": "24.15.0",
+    "tools": "0.0.3",
+    "sdk": "0.0.3"
+  },
+  "home": {
+    "fullName": "nirvana-g-bot-01/moksha-public-sample",
+    "path": "."
+  },
+  "builtAt": "2026-12-15T06:36:43Z"
+}
